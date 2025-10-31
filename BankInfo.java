@@ -3,4 +3,7 @@ public interface BankInfo {
     void debit(String passWord,int amount);
     void credit(String passWord,int amount);
     void changePin(String oldPass,String newPass);
+    void rateOfInterest(int year);
+
+
 }
