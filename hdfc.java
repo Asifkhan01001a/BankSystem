@@ -53,15 +53,15 @@ public class hdfc implements BankInfo{
             System.out.println("Pahele kama le bhai");
         }
 
-        if(this.passWord.equals(passWord) && amount<balance){
-            System.out.println("wait for a few sec");
+        if(this.passWord.equals(passWord) && amount<=balance){
+
             balance-=amount;
-//            wait(5);
+
             System.out.println("collect your cash");
-//            wait(5);
-            System.out.println(balance);
-//            wait(5);
-            System.out.println("thank for visiting HDFC bank");
+
+            System.out.println("Your current balance is "+balance);
+
+            System.out.println("***********thank for visiting HDFC bank**********");
         }
     }
 
@@ -82,9 +82,9 @@ public class hdfc implements BankInfo{
     }
 
     @Override
-    public void changePin(String oldPass, String newPass) throws InterruptedException {
-//        System.out.println("Enter old pass");
-        wait(5);
+    public void changePin(String oldPass, String newPass){
+
+
         if(!this.passWord.equals(oldPass)){
             System.out.println("Enter valid pass");
         }
