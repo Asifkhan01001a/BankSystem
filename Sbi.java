@@ -9,7 +9,7 @@ public class Sbi implements BankInfo{
     private int balance;
     private String name;
     private final double ROI;
-
+    private String bankName;
 
     Sbi(String passWord,int balance,String name){
         this.passWord=passWord;
